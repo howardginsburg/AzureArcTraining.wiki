@@ -1,4 +1,10 @@
-**# Prerequisite to Onboard Kubernetes (K3S) as an Arc Kubernetes resource**
+# Arc Day Prequisites
+
+## Step 1: Run the server environment setup script.
+
+1. https://github.com/howardginsburg/AzureArcTraining#1-deploy-resources
+
+## Step 2: Prepare a Kubernetes (K3S) environment.
 
 1. Ensure Docker for Desktop is installed on your machine. [ Windows or Linux Machines - Recap:Docker Day ].
 2. Enable Kubernetes cluster Docker for Desktop [kubeconfig created and pointing to a cluster].
